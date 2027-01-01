@@ -15,3 +15,4 @@ ol,ul{padding-left:22px}
 footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
 footer a{color:var(--muted)}
 code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.92em}
+a.get{display:inline-block;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none;padding:12px 20px;border-radius:12px}
